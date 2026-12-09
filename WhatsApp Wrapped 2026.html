@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>WhatsApp Wrapped 2026</title>
+<meta name="claude:search" content="Story ala Spotify Wrapped untuk chat WhatsApp berdua, dibuka di HP. Tap untuk ganti slide: total pesan, siapa yang chat duluan, jam paling rame, kata dan emoji favorit, rekor lama tidak dibalas, dan siapa yang lebih bucin. Hanya angka, kata, dan emoji.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--font:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#1a0a14;overflow:hidden;font-family:var(--font);-webkit-tap-highlight-color:transparent;user-select:none}
+#app{position:fixed;inset:0;max-width:520px;margin:0 auto}
+.slide{position:absolute;inset:0;padding:64px 26px 44px;display:flex;flex-direction:column;justify-content:center;gap:14px;opacity:0;visibility:hidden;transition:opacity .25s}
+.slide.on{opacity:1;visibility:visible}
+.s1{background:#2b1055;color:#ffe9f1;--a:#ff7aa8}
+.s2{background:#ffd23f;color:#2a1500;--a:#2a1500}
+.s3{background:#0f2a3d;color:#e8fbf6;--a:#7ff0d0}
+.s4{background:#e8335e;color:#fff3ee;--a:#ffe27a}
+.s5{background:#e4defa;color:#1e1240;--a:#5b3fd0}
+.s6{background:#1a0a14;color:#ffe9f1;--a:#ff7aa8}
+p.k{font-size:17px;font-weight:700;opacity:.8}
+.big{font-size:clamp(64px,22vw,112px);font-weight:800;line-height:.95;letter-spacing:-.03em;color:var(--a)}
+h2{font-size:clamp(30px,9vw,44px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+p{font-size:18px;line-height:1.35}
+.bar{display:flex;height:44px;border-radius:22px;overflow:hidden;margin:6px 0}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:15px;color:#1a0a14}
+.row{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:16px}
+.row span:last-child{text-align:right}
+.chart{display:flex;align-items:flex-end;gap:3px;height:150px;margin:8px 0 2px}
+.chart b{flex:1;background:var(--a);opacity:.4;border-radius:3px 3px 0 0;min-height:3px}
+.chart b.top{opacity:1}
+.axis{display:flex;justify-content:space-between;font-size:12px;opacity:.7}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.two h3{font-size:19px;font-weight:800;margin-bottom:6px}
+.two ol{padding-left:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.two li{font-size:19px;font-weight:700;line-height:1.1}
+.two li small{display:block;font-size:13px;font-weight:400;opacity:.75}
+.emo{font-size:46px;line-height:1.1}
+.emo small{font-size:15px;font-weight:700;display:block}
+.score{display:flex;flex-direction:column;gap:9px;margin-top:4px}
+.score div{display:flex;justify-content:space-between;gap:12px;font-size:16px;padding-bottom:8px;border-bottom:1px solid rgba(255,233,241,.18)}
+.score b{color:var(--a);white-space:nowrap}
+.prog{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);left:14px;right:14px;display:flex;gap:5px;z-index:5}
+.prog i{flex:1;height:4px;border-radius:2px;background:rgba(128,128,128,.4);overflow:hidden}
+.prog i::after{content:"";display:block;height:100%;width:0;background:#fff}
+.prog i.done::after{width:100%}
+.hint{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);left:0;right:0;text-align:center;font-size:13px;opacity:.55;z-index:5;pointer-events:none}
+.tap{position:absolute;inset:0;z-index:4;display:flex}
+.tap div{height:100%}
+.tap div:first-child{width:33%}.tap div:last-child{flex:1}
+@media (prefers-reduced-motion:reduce){.slide{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<div class="prog" id="prog"></div>
+
+<section class="slide s1">
+<p class="k">WhatsApp Wrapped 2026 · 20 Jun sampai 8 Des</p>
+<h2>Selama 172 hari, kalian ngirim</h2>
+<div class="big" data-n="50658">0</div>
+<h2>pesan.</h2>
+<div class="bar"><i style="width:52.4%;background:#ff7aa8">Agem</i><i style="width:47.6%;background:#ffe27a">Ramdan</i></div>
+<div class="row"><span>Agem 26.569 (52%)</span><span>Ramdan 24.089 (48%)</span></div>
+<p>Agem menang 2.480 pesan. Rata-rata 295 pesan tiap hari, tanpa ada satu hari pun bolong.</p>
+</section>
+
+<section class="slide s2">
+<p class="k">Siapa yang chat duluan tiap hari</p>
+<h2>Ramdan yang buka hari paling sering</h2>
+<div class="big" data-n="134" data-suf=" hari">0</div>
+<p>dari 172 hari, pesan pertama datang dari Ramdan. Agem cuma 38 hari.</p>
+<div class="bar"><i style="width:78%;background:#2a1500;color:#ffd23f">Ramdan 78%</i><i style="width:22%;background:#fff6cc">Agem</i></div>
+<p>Tapi setelah diam 6 jam atau lebih, Agem yang lebih sering mulai lagi: 75 kali, Ramdan 62.</p>
+</section>
+
+<section class="slide s3">
+<p class="k">Jam paling rame</p>
+<div class="big" data-n="22" data-pad="2" data-suf=".00">0</div>
+<p>Jam 22 itu puncaknya: 5.428 pesan. Disusul jam 21 (5.116) dan jam 19 (4.760).</p>
+<div class="chart" id="chart"></div>
+<div class="axis"><span>00</span><span>06</span><span>12</span><span>18</span><span>23</span></div>
+<h2>Chat paling malem</h2>
+<p>Agem 05.59 (4 Jul). Ramdan 05.47 (27 Agu). Dari 00.00 sampai 05.59 ada 2.159 pesan: Ramdan 1.181, Agem 978.</p>
+</section>
+
+<section class="slide s4">
+<p class="k">Kata dan emoji favorit</p>
+<div class="two">
+<div><h3>Ramdan</h3>
+<ol><li>sayang<small>5.880x</small></li><li>syang<small>860x</small></li><li>cantik<small>592x</small></li></ol></div>
+<div><h3>Agem</h3>
+<ol><li>sayang<small>473x</small></li><li>yauda<small>393x</small></li><li>gapapa<small>385x</small></li></ol></div>
+</div>
+<div class="two">
+<div class="emo">😔<small>163x, favorit Ramdan</small></div>
+<div class="emo">😭<small>2.632x, favorit Agem</small></div>
+</div>
+<p>Ramdan paling sering pakai 😔, lalu 😭 dan 💖. Agem 😭 jauh di atas, disusul 😔 dan 🙄.</p>
+</section>
+
+<section class="slide s5">
+<p class="k">Rekor paling lama ga dibales</p>
+<div class="big" data-n="14" data-suf=" jam">0</div>
+<h2>33 menit</h2>
+<p>Pesan Agem 26 Nov jam 21.53 baru Ramdan bales 27 Nov jam 12.26.</p>
+<p>Rekor Agem membalas: 12 jam 31 menit (2 Nov 21.04 sampai 3 Nov 09.35).</p>
+<p>Rekor di siang hari: pesan Ramdan 26 Agu jam 07.00 baru dibales Agem jam 16.56, 9 jam 56 menit.</p>
+<p>Kalau lagi aktif, balesan kalian sama-sama median 1 menit.</p>
+</section>
+
+<section class="slide s6">
+<p class="k">Putusan akhirnya</p>
+<h2>Yang lebih bucin: Ramdan.</h2>
+<div class="score">
+<div><span>Buka chat duluan</span><b>134 vs 38 hari</b></div>
+<div><span>Kata “sayang” dan turunannya</span><b>6.245 vs 450</b></div>
+<div><span>Kata “cantik”</span><b>639 vs 46</b></div>
+<div><span>Total ketikan</span><b>571 rb vs 481 rb huruf</b></div>
+<div><span>Jumlah pesan</span><b>Agem unggul 2.480</b></div>
+</div>
+<p>Agem menang di jumlah pesan dan 😭, tapi angkanya kalah jauh. Ramdan menang telak di 4 dari 5 kategori.</p>
+</section>
+
+<div class="tap" id="tap"><div id="prev"></div><div id="next"></div></div>
+<div class="hint" id="hint">Tap kanan untuk lanjut, kiri untuk mundur</div>
+</div>
+<script>
+(function(){
+var slides=[].slice.call(document.querySelectorAll('.slide')),cur=0,prog=document.getElementById('prog');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+slides.forEach(function(){prog.appendChild(document.createElement('i'))});
+var hours=[1600,280,78,85,26,90,96,149,603,983,1176,2010,2073,2165,2345,2069,3147,3319,4241,4760,4197,5116,5428,4622];
+var ch=document.getElementById('chart'),mx=Math.max.apply(null,hours);
+hours.forEach(function(v,i){var b=document.createElement('b');b.style.height=Math.max(2,v/mx*100)+'%';if(i===22)b.className='top';b.title=i+':00';ch.appendChild(b)});
+function fmt(n){return n.toLocaleString('id-ID')}
+function count(el){
+ var t=+el.dataset.n,suf=el.dataset.suf||'',pad=+el.dataset.pad||0;
+ function show(v){var s=pad?String(v).padStart(pad,'0'):fmt(v);el.textContent=s+suf}
+ if(reduce){show(t);return}
+ var st=null,d=1100;
+ function f(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/d),e=1-Math.pow(1-p,3);show(Math.round(t*e));if(p<1)requestAnimationFrame(f)}
+ requestAnimationFrame(f);
+}
+function go(i){
+ if(i<0)i=0;if(i>=slides.length){i=slides.length-1}
+ cur=i;
+ slides.forEach(function(s,k){s.classList.toggle('on',k===i)});
+ [].forEach.call(prog.children,function(p,k){p.classList.toggle('done',k<=i)});
+ slides[i].querySelectorAll('[data-n]').forEach(count);
+ document.getElementById('hint').style.opacity=i===0?'.55':'0';
+}
+document.getElementById('next').addEventListener('click',function(){go(cur+1)});
+document.getElementById('prev').addEventListener('click',function(){go(cur-1)});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' ')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+go(0);
+})();
+</script>
+</body>
+</html>
